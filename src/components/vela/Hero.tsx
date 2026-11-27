@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-const HEADING = "Wear the Story";
+const HEADING = "OLD AND VINTAGE COLLECTION";
 
 export const Hero = () => {
   return (
@@ -21,7 +21,7 @@ export const Hero = () => {
             transition={{ delay: 1.6, duration: 0.7 }}
             className="mb-5 text-[10px] uppercase tracking-vela text-vela-terracotta md:text-xs"
           >
-            New Collection — SS 2025
+            New Collection 
           </motion.p>
 
           <h1 className="font-display text-4xl font-light italic leading-[0.95] text-vela-cream sm:text-5xl md:text-6xl lg:text-7xl">
@@ -53,8 +53,7 @@ export const Hero = () => {
             transition={{ delay: 2.4, duration: 0.7 }}
             className="mt-8 max-w-md text-sm leading-relaxed text-vela-cream/70 md:text-base"
           >
-            VELA crafts clothing that carries meaning. Each piece is a conversation
-            between fabric, form, and the person who wears it.
+            Vintage Designer and collector I make 19 and 18th century clothes
           </motion.p>
 
           <motion.div

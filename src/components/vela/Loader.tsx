@@ -23,7 +23,7 @@ export const Loader = () => {
             transition={{ duration: 1.2, ease: "easeOut" }}
             className="font-display text-5xl font-semibold text-vela-cream tracking-vela md:text-7xl"
           >
-            VELA
+            April Rhain
           </motion.h1>
           <motion.div
             initial={{ scaleX: 0 }}

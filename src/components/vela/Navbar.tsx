@@ -87,7 +87,7 @@ export const Navbar = () => {
             className="fixed inset-0 z-[60] bg-vela-charcoal lg:hidden"
           >
             <div className="flex h-16 items-center justify-between px-6 md:h-20">
-              <span className="font-display text-2xl font-semibold tracking-vela text-vela-cream">VELA</span>
+              <span className="font-display text-2xl font-semibold tracking-vela text-vela-cream">April Rhain</span>
               <button onClick={() => setOpen(false)} className="text-vela-cream" aria-label="Close menu">
                 <X size={22} />
               </button>
