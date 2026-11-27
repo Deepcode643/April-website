@@ -28,7 +28,7 @@ export const Navbar = () => {
       >
         <div className="mx-auto flex h-16 w-full max-w-[1440px] items-center justify-between px-6 md:h-20 md:px-10">
           <a href="#top" className="font-display text-2xl font-semibold tracking-vela text-vela-charcoal md:text-3xl">
-            VELA
+            APRIL RHAIN
           </a>
 
           <nav className="hidden items-center gap-10 lg:flex">
