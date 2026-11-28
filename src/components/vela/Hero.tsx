@@ -9,7 +9,7 @@ export const Hero = () => {
         <div className="relative col-span-1 h-[55vh] overflow-hidden md:col-span-3 md:h-full">
           <img
             src="/image/ap-hero-image.png"
-            alt="April Rhain vintage fashion collection my name is deep what is happening "
+            alt="April Rhain vintage fashion collection "
             className="h-full w-full origin-center object-cover animate-ken-burns"
           />
         </div>
