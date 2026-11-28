@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-const HEADING = ["OLD STORIES.", "TIMELESS STYLE."];
+const HEADING = ["APRIL RHAIN.", "TIMELESS STYLE."];
 
 export const Hero = () => {
   return (
@@ -9,7 +9,7 @@ export const Hero = () => {
         <div className="relative col-span-1 h-[55vh] overflow-hidden md:col-span-3 md:h-full">
           <img
             src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1400"
-            alt="Editorial portrait wearing VELA SS 2025"
+            alt="April Rhain vintage fashion collection"
             className="h-full w-full origin-center object-cover animate-ken-burns"
           />
         </div>
@@ -83,14 +83,10 @@ export const Hero = () => {
           {Array.from({ length: 2 }).map((_, k) => (
             <div key={k} className="flex">
               {[
-                "Free Shipping over ₹2999",
-                "New arrivals every Friday",
-                "Sustainably made",
-                "Wear the Story",
-                "Free Shipping over ₹2999",
-                "New arrivals every Friday",
-                "Sustainably made",
-                "Wear the Story",
+                "Discover April Rhain",
+"Vintage fashion, timeless stories",
+"Curated vintage clothing",
+"Wear the Story",
               ].map((t, i) => (
                 <span key={i} className="mx-8 flex items-center gap-8">
                   {t} <span className="text-vela-cream/60">•</span>
