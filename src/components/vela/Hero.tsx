@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 
 const HEADING = ["APRIL RHAIN.", "TIMELESS STYLE."];
@@ -8,8 +9,8 @@ export const Hero = () => {
       <div className="grid min-h-screen grid-cols-1 md:grid-cols-5">
         <div className="relative col-span-1 h-[55vh] overflow-hidden md:col-span-3 md:h-full">
           <img
-            src="/image/ap-hero-image.png"
-            alt="April Rhain vintage fashion collection "
+            src={`${import.meta.env.BASE_URL}image/ap-hero-image.png`}
+            alt="April Rhain vintage fashion collection"
             className="h-full w-full origin-center object-cover animate-ken-burns"
           />
         </div>
@@ -21,30 +22,30 @@ export const Hero = () => {
             transition={{ delay: 1.6, duration: 0.7 }}
             className="mb-5 text-[10px] uppercase tracking-vela text-vela-terracotta md:text-xs"
           >
-            New Collection 
+            New Collection
           </motion.p>
 
           <h1 className="font-display text-4xl font-light italic leading-[1.05] text-vela-cream sm:text-5xl md:text-5xl lg:text-6xl">
-  {HEADING.map((line, lineIndex) => (
-    <span key={lineIndex} className="block whitespace-nowrap">
-      {line.split("").map((ch, i) => (
-        <motion.span
-          key={i}
-          initial={{ opacity: 0, y: 40 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: 0.6,
-            delay: 1.7 + lineIndex * 0.5 + i * 0.04,
-            ease: [0.7, 0, 0.3, 1],
-          }}
-          className="inline-block"
-        >
-          {ch === " " ? "\u00A0" : ch}
-        </motion.span>
-      ))}
-    </span>
-  ))}
-</h1>
+            {HEADING.map((line, lineIndex) => (
+              <span key={lineIndex} className="block whitespace-nowrap">
+                {line.split("").map((ch, i) => (
+                  <motion.span
+                    key={i}
+                    initial={{ opacity: 0, y: 40 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{
+                      duration: 0.6,
+                      delay: 1.7 + lineIndex * 0.5 + i * 0.04,
+                      ease: [0.7, 0, 0.3, 1],
+                    }}
+                    className="inline-block"
+                  >
+                    {ch === " " ? "\u00A0" : ch}
+                  </motion.span>
+                ))}
+              </span>
+            ))}
+          </h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -52,7 +53,9 @@ export const Hero = () => {
             transition={{ delay: 2.4, duration: 0.7 }}
             className="mt-8 max-w-md text-sm leading-relaxed text-vela-cream/70 md:text-base"
           >
-            April Rhain is a vintage designer and collector, bringing the beauty of 18th and 19th century clothing to life through timeless fashion.
+            April Rhain is a vintage designer and collector, bringing the
+            beauty of 18th and 19th century clothing to life through timeless
+            fashion.
           </motion.p>
 
           <motion.div
@@ -84,9 +87,9 @@ export const Hero = () => {
             <div key={k} className="flex">
               {[
                 "Discover April Rhain",
-"Vintage fashion, timeless stories",
-"Curated vintage clothing",
-"Wear the Story",
+                "Vintage fashion, timeless stories",
+                "Curated vintage clothing",
+                "Wear the Story",
               ].map((t, i) => (
                 <span key={i} className="mx-8 flex items-center gap-8">
                   {t} <span className="text-vela-cream/60">•</span>
