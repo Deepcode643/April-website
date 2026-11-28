@@ -8,7 +8,7 @@ export const Hero = () => {
       <div className="grid min-h-screen grid-cols-1 md:grid-cols-5">
         <div className="relative col-span-1 h-[55vh] overflow-hidden md:col-span-3 md:h-full">
           <img
-            src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1400"
+            src="/image/ap-hero-image.png"
             alt="April Rhain vintage fashion collection"
             className="h-full w-full origin-center object-cover animate-ken-burns"
           />
