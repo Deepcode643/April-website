@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-const HEADING = "OLD AND VINTAGE COLLECTION";
+const HEADING = ["OLD STORIES.", "TIMELESS STYLE."];
 
 export const Hero = () => {
   return (
@@ -24,28 +24,27 @@ export const Hero = () => {
             New Collection 
           </motion.p>
 
-          <h1 className="font-display text-4xl font-light italic leading-[0.95] text-vela-cream sm:text-5xl md:text-6xl lg:text-7xl">
-            <motion.span
-              initial="initial"
-              animate="animate"
-              variants={{ animate: { transition: { staggerChildren: 0.04, delayChildren: 1.7 } } }}
-              className="inline-block"
-            >
-              {HEADING.split("").map((ch, i) => (
-                <motion.span
-                  key={i}
-                  variants={{
-                    initial: { opacity: 0, y: 40 },
-                    animate: { opacity: 1, y: 0 },
-                  }}
-                  transition={{ duration: 0.6, ease: [0.7, 0, 0.3, 1] }}
-                  className="inline-block"
-                >
-                  {ch === " " ? "\u00A0" : ch}
-                </motion.span>
-              ))}
-            </motion.span>
-          </h1>
+          <h1 className="font-display text-4xl font-light italic leading-[1.05] text-vela-cream sm:text-5xl md:text-5xl lg:text-6xl">
+  {HEADING.map((line, lineIndex) => (
+    <span key={lineIndex} className="block whitespace-nowrap">
+      {line.split("").map((ch, i) => (
+        <motion.span
+          key={i}
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: 0.6,
+            delay: 1.7 + lineIndex * 0.5 + i * 0.04,
+            ease: [0.7, 0, 0.3, 1],
+          }}
+          className="inline-block"
+        >
+          {ch === " " ? "\u00A0" : ch}
+        </motion.span>
+      ))}
+    </span>
+  ))}
+</h1>
 
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -53,7 +52,7 @@ export const Hero = () => {
             transition={{ delay: 2.4, duration: 0.7 }}
             className="mt-8 max-w-md text-sm leading-relaxed text-vela-cream/70 md:text-base"
           >
-            Vintage Designer and collector I make 19 and 18th century clothes
+            April Rhain is a vintage designer and collector, bringing the beauty of 18th and 19th century clothing to life through timeless fashion.
           </motion.p>
 
           <motion.div
